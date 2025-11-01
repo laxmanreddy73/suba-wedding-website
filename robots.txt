@@ -1,0 +1,26 @@
+# robots.txt - Crawler Configuration
+# Allow all crawlers to crawl the site
+User-agent: *
+Allow: /
+Allow: /static/
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# Disallow private/admin paths
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Disallow: /internal/
+
+# Specific rules for known bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Point to sitemap
+Sitemap: https://subadesigns.com/sitemap.xml
